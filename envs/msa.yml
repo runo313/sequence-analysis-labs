@@ -1,0 +1,25 @@
+name: msa_labs
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - biopython
+  - numpy
+  - pandas
+  - matplotlib
+  - jupyterlab
+  - pytest
+  - seqkit        
+  - blast         
+  - emboss        
+  - clustalo      
+  - mafft
+  - muscle        
+  - t-coffee      
+  - hmmer         
+  - mummer4       
+  - lastz         
+  - gnuplot       
+  - entrez-direct
+  - ncbi-datasets-cli
